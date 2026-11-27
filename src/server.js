@@ -15,7 +15,10 @@ const prisma = require('./prisma')
 const app = express()
 
 app.use(cors({
-  origin: 'http://localhost:5173'
+  origin: [
+    'http://localhost:5173',
+    'https://solucoes-opme.vercel.app'
+  ]
 }))
 
 app.use(express.json())
